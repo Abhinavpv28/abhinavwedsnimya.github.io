@@ -3,9 +3,8 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   const SITE_URL = "https://abhinavwedsnimya.github.io/";
-  const VENUE = "Pandarathu Valappil House, Vilayancode, Kannur, Vilayancode PO, Kerala";
-  const MAPS =
-    "https://www.google.com/maps/search/?api=1&query=Pandarathu%20Valappil%20House%2C%20Vilayancode%2C%20Kannur%2C%20Kerala";
+  const VENUE = "Pandarathu Valappil, Vilayancode, Kadannappalli Road, Near East Anganwadi / Pentac Solution, Kannur District, Kerala";
+  const MAPS = "https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac";
 
   const INTERACTIVE_SELECTOR =
     "a, button, .interactive, .selectable, input, textarea, select, label, summary";
@@ -540,7 +539,7 @@
 
   /* ---------- WhatsApp share ---------- */
   const shareText =
-    "You're invited to the wedding reception of Abhinav & Nimya!\n\nReception · December 26, 2026, 7:00 PM onwards\nVenue: Groom's residence, Pandarathu Valappil House, Vilayancode, Kannur, Vilayancode PO, Kerala\n" +
+    `You're invited to the wedding reception of Abhinav & Nimya!\n\nReception · December 26, 2026, 7:00 PM onwards\nVenue: ${VENUE}\nMaps: ${MAPS}\n` +
     SITE_URL;
   const waUrl = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
 
@@ -902,5 +901,41 @@
       pendingUnmute = false;
     }
     applyAudibleState();
+  });
+
+  const rsvpForm = document.getElementById("rsvpForm");
+  const rsvpStatus = document.getElementById("rsvpStatus");
+  const rsvpFallback = document.getElementById("rsvpFallback");
+
+  rsvpForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const formData = new FormData(rsvpForm);
+    const name = String(formData.get("name") || "").trim();
+    const attendance = String(formData.get("attendance") || "Joyfully accepts");
+    const guestCount = String(formData.get("guests") || "1");
+    const note = String(formData.get("message") || "").trim();
+    const message = [
+      "RSVP — ABHINAV & NIMYA",
+      "",
+      `Name: ${name}`,
+      `Attendance: ${attendance}`,
+      ...(attendance === "Joyfully accepts" ? [`Guests: ${guestCount}`] : []),
+      ...(note ? [`Message: ${note}`] : []),
+      "",
+      "Wedding reception: December 26, 2026",
+      `Location: ${VENUE}`,
+      `Maps: ${MAPS}`,
+    ].join("\n");
+    const rsvpUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+
+    if (rsvpFallback) {
+      rsvpFallback.href = rsvpUrl;
+      rsvpFallback.hidden = false;
+    }
+    if (rsvpStatus) {
+      rsvpStatus.textContent = "Your RSVP is ready in WhatsApp. Choose the hosts to send it.";
+      rsvpStatus.hidden = false;
+    }
+    window.open(rsvpUrl, "_blank", "noopener,noreferrer");
   });
 })();
