@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Josefin+Sans:wght@300;400;500;600&family=Noto+Sans+Malayalam:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261107-sunset-only-27" />
+  <link rel="stylesheet" href="styles.css?v=20261206-rsvp-form-3" />
 </head>
 <body>
   <!-- Soft veil threshold — remove this block (+ CSS .entry-veil + JS openEntryVeil) to revert -->
@@ -105,16 +105,21 @@
           <span></span><span></span><span></span>
         </div>
       </div>
+      <div class="hero__art-copy">
+        <p class="hero__art-kicker">Together forever</p>
+        <h1 class="hero__art-names">Abhinav <span>&amp;</span> Nimya</h1>
+        <p class="hero__art-invite">We invite you to celebrate<br />our wedding reception</p>
+        <p class="hero__art-date">26 <span>✦</span> 12 <span>✦</span> 2026</p>
+        <a class="hero__art-scroll" href="#invite" aria-label="Scroll to invitation"><span aria-hidden="true"></span></a>
+      </div>
       <canvas id="petals" class="petals" aria-hidden="true"></canvas>
     </section>
     <header class="site-nav">
       <a class="site-nav__brand" href="#hero">Abhinav &amp; Nimya</a>
       <nav class="site-nav__links" aria-label="Main navigation">
         <a href="#hero">Home</a>
-        <a href="#memories">Story</a>
         <a href="#venue">Details</a>
-        <a href="#memories">Gallery</a>
-        <a href="#closing">RSVP</a>
+        <a href="#rsvp">RSVP</a>
       </nav>
     </header>
     <div class="kolam-divider" aria-hidden="true">
@@ -177,48 +182,6 @@
     <div class="kolam-divider" aria-hidden="true">
       <svg viewBox="0 0 320 40"><use href="#kolam-line" /></svg>
     </div>
-    <section class="memories section" id="memories">
-      <div class="section-head reveal">
-        <p class="eyebrow">Our Story</p>
-        <h2 class="section-title">A little of us</h2>
-        <p class="section-lead">A few frames from the day our families blessed this beginning — jasmine, laughter, and quiet promises.</p>
-      </div>
-      <div class="memory-stack">
-        <article class="memory memory--left reveal">
-          <div class="memory__frame">
-            <img src="assets/images/template-story-couple.jpg" alt="The couple seated together outdoors" width="287" height="222" loading="lazy" />
-          </div>
-          <div class="memory__caption">
-            <span class="memory__word">Together</span>
-            <p class="memory__kicker">The glance</p>
-            <p>Soft smiles, jasmine in her braid, and a promise in the air — the kind of look that already feels like home.</p>
-            <p class="malayalam soft">ഇരുകണ്ണുകളിലും ഒരേ സ്വപ്നം</p>
-          </div>
-        </article>
-        <article class="memory memory--right reveal">
-          <div class="memory__frame">
-            <img src="assets/images/template-gallery-stage.jpg" alt="Wedding stage decorated with flowers and lights" width="274" height="103" loading="lazy" />
-          </div>
-          <div class="memory__caption">
-            <span class="memory__word">Promise</span>
-            <p class="memory__kicker">The vow unspoken</p>
-            <p>Foreheads touching, hands held — a quiet moment between two hearts choosing forever.</p>
-            <p class="malayalam soft">മൗനത്തില്‍ പറഞ്ഞ ഉറപ്പ്</p>
-          </div>
-        </article>
-        <article class="memory memory--left memory--hands reveal">
-          <div class="memory__frame memory__frame--wide">
-            <img src="assets/images/template-gallery-lamp.jpg" alt="Traditional brass lamps at the wedding" width="102" height="103" loading="lazy" />
-          </div>
-          <div class="memory__caption">
-            <span class="memory__word">Blessed</span>
-            <p class="memory__kicker">Henna &amp; gold</p>
-            <p>Intricate mehendi, warm gold, and fingers intertwined — a small portrait of the life we're about to begin.</p>
-            <p class="malayalam soft">സ്വർണ്ണ കണ്ഠികളും പൂവ് മെഹന്തിയും</p>
-          </div>
-        </article>
-      </div>
-    </section>
     <div class="kolam-divider" aria-hidden="true">
       <svg viewBox="0 0 320 40"><use href="#kolam-line" /></svg>
     </div>
@@ -255,16 +218,18 @@
         <div class="venue__card reveal">
           <p class="eyebrow">Reception venue</p>
           <h2 class="section-title">Wedding Details</h2>
-          <h3 class="venue__name selectable">Groom's residence</h3>
+          <h3 class="venue__name selectable">Wedding Reception</h3>
           <address class="venue__address selectable">
-            Pandarathu Valappil House,<br />
-            Vilayancode, Kannur,<br />
-            Vilayancode PO, Kerala
+            Pandarathu Valappil,<br />
+            Vilayancode,<br />
+            Kadannappalli Road,<br />
+            Near East Anganwadi / Pentac Solution,<br />
+            Kannur District, Kerala
           </address>
           <div class="venue__actions">
             <a
               class="btn interactive"
-              href="https://www.google.com/maps/search/?api=1&amp;query=Pandarathu%20Valappil%20House%2C%20Vilayancode%2C%20Kannur%2C%20Kerala"
+              href="https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac"
               target="_blank"
               rel="noopener noreferrer"
               data-tap
@@ -287,23 +252,23 @@
         <div class="reach__map">
           <div class="reach__map-media">
             <iframe
-              title="Map to the groom's residence"
+              title="Map to the reception location"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
               allowfullscreen
-              src="https://maps.google.com/maps?q=Pandarathu%20Valappil%20House%2C%20Vilayancode%2C%20Kannur%2C%20Kerala&z=15&output=embed"
+              src="https://maps.google.com/maps?q=12.078641%2C75.280972&z=17&output=embed"
             ></iframe>
             <div class="reach__map-veil" aria-hidden="true"></div>
             <a
               class="reach__pin interactive"
-              href="https://www.google.com/maps/search/?api=1&amp;query=Pandarathu%20Valappil%20House%2C%20Vilayancode%2C%20Kannur%2C%20Kerala"
+              href="https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac"
               target="_blank"
               rel="noopener noreferrer"
               data-tap
             >
               <span class="reach__pin-dot" aria-hidden="true"></span>
               <span class="reach__pin-text">
-                <strong>Pandarathu Valappil House</strong>
+                <strong>Pandarathu Valappil · Vilayancode</strong>
                 <em>Tap for directions</em>
               </span>
             </a>
@@ -324,11 +289,33 @@
     <div class="kolam-divider" aria-hidden="true">
       <svg viewBox="0 0 320 40"><use href="#kolam-line" /></svg>
     </div>
-    <section class="closing section" id="closing">
+    <section class="closing section" id="rsvp">
       <div class="closing__inner reveal">
-        <p class="eyebrow">With gratitude</p>
-        <h2 class="section-title">We can't wait to celebrate with you</h2>
-        <p class="closing__names">Abhinav P V <span class="amp">&</span> Nimya</p>
+        <p class="eyebrow">Wedding Reception · December 26, 2026</p>
+        <h2 class="section-title">Will you join us?</h2>
+        <form class="rsvp-form" id="rsvpForm">
+          <label class="rsvp-form__field" for="rsvpName">
+            <span>Your name</span>
+            <input id="rsvpName" name="name" type="text" autocomplete="name" maxlength="80" required />
+          </label>
+          <fieldset class="rsvp-form__attendance">
+            <legend>Will you attend?</legend>
+            <label><input type="radio" name="attendance" value="Joyfully accepts" checked /><span>Joyfully accepts</span></label>
+            <label><input type="radio" name="attendance" value="Regretfully declines" /><span>Regretfully declines</span></label>
+          </fieldset>
+          <label class="rsvp-form__field" for="rsvpGuests">
+            <span>Number of guests</span>
+            <input id="rsvpGuests" name="guests" type="number" min="1" max="10" value="1" />
+          </label>
+          <label class="rsvp-form__field rsvp-form__message" for="rsvpMessage">
+            <span>Message (optional)</span>
+            <textarea id="rsvpMessage" name="message" rows="3" maxlength="400"></textarea>
+          </label>
+          <button class="btn rsvp-form__submit" type="submit">Send RSVP on WhatsApp</button>
+        </form>
+        <p class="rsvp-form__status" id="rsvpStatus" role="status" aria-live="polite" hidden></p>
+        <a class="link-btn rsvp-form__fallback" id="rsvpFallback" href="#" target="_blank" rel="noopener noreferrer" hidden>Open RSVP in WhatsApp</a>
+        <p class="closing__names">Abhinav P V <span class="amp">&amp;</span> Nimya</p>
         <p class="malayalam soft">അഭിനവ് പി വി</p>
       </div>
     </section>
@@ -338,7 +325,7 @@
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
-  <script src="script.js?v=20261107-new-hero-effects-3"></script>
+  <script src="script.js?v=20261206-reception-address"></script>
   
 <script>
 (function () {
