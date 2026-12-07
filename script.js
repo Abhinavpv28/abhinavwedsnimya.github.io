@@ -6,7 +6,7 @@
   const VENUE = "Pandarathu Valappil, Vilayancode, Kadannappalli Road, Near East Anganwadi / Pentac Solution, Kannur District, Kerala";
   const CEREMONY_VENUE = "Sree Kudakkath Kottanachery Temple Auditorium";
   const MAPS = "https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac";
-  const RSVP_WHATSAPP_NUMBER = ""; // Digits only, including country code.
+  const RSVP_WHATSAPP_NUMBER = "+91 8547588094"; // Digits only, including country code.
 
   const INTERACTIVE_SELECTOR =
     "a, button, .interactive, .selectable, input, textarea, select, label, summary";
