@@ -2,8 +2,9 @@
   const MUHURTHAM = new Date("2026-12-26T11:30:00+05:30").getTime();
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  const SITE_URL = "https://abhinavpv28.github.io/abhinavwedsnimya.github.io";
+  const SITE_URL = "https://abhinavpv28.github.io/abhinavwedsnimya.github.io/";
   const VENUE = "Pandarathu Valappil, Vilayancode, Kadannappalli Road, Near East Anganwadi / Pentac Solution, Kannur District, Kerala";
+  const CEREMONY_VENUE = "Sree Kudakkath Kottanachery Temple Auditorium";
   const MAPS = "https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac";
   const RSVP_WHATSAPP_NUMBER = "+91 8547588094"; // Digits only, including country code.
 
@@ -539,19 +540,39 @@
   }
 
   /* ---------- WhatsApp share ---------- */
-  const shareText =
-    `You're invited to the wedding reception of Abhinav & Nimya!\n\nReception · December 26, 2026, 5:00 PM onwards\nVenue: ${VENUE}\n\nWebsite: ${SITE_URL}`;
-  const waUrl = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
+  const receptionShareText = [
+    "You're invited to the wedding reception of Abhinav & Nimya!",
+    "",
+    "Reception · December 26, 2026, 5:00 PM onwards",
+    `Venue: ${VENUE}`,
+    "",
+    `Website: ${SITE_URL}`,
+  ].join("\n");
+  const ceremonyShareText = [
+    "You're invited to join us for our wedding ceremony and reception!",
+    "",
+    "Wedding ceremony (Muhurtham) · December 26, 2026, 11:30 AM–12:25 PM",
+    `Venue: ${CEREMONY_VENUE}`,
+    "",
+    "Reception · December 26, 2026, 5:00 PM onwards",
+    `Venue: ${VENUE}`,
+    "",
+    `Website: ${SITE_URL}`,
+  ].join("\n");
+  const receptionWaUrl = `https://wa.me/?text=${encodeURIComponent(receptionShareText)}`;
+  const ceremonyWaUrl = `https://wa.me/?text=${encodeURIComponent(ceremonyShareText)}`;
 
-  function openWhatsApp() {
-    window.open(waUrl, "_blank", "noopener,noreferrer");
+  function openWhatsApp(url) {
+    window.open(url, "_blank", "noopener,noreferrer");
   }
 
   const shareBtnVenue = document.getElementById("shareBtnVenue");
-  if (shareBtnVenue) shareBtnVenue.href = waUrl;
+  if (shareBtnVenue) shareBtnVenue.href = receptionWaUrl;
+  const shareCeremonyBtn = document.getElementById("shareCeremonyBtn");
+  if (shareCeremonyBtn) shareCeremonyBtn.href = ceremonyWaUrl;
   document.getElementById("shareBtn")?.addEventListener("click", (e) => {
     e.preventDefault();
-    openWhatsApp();
+    openWhatsApp(receptionWaUrl);
   });
 
   /* ---------- Tab attention title ---------- */
@@ -559,8 +580,7 @@
   const awayTitles = [
     "Psst… you're invited!",
     "Save the date · Dec 26",
-    "G & P are waiting ✨",
-    "Don't miss the muhurtham!",
+    "A & N are waiting ✨",
     "Come back — you're invited!",
   ];
   let awayIdx = 0;
@@ -646,7 +666,7 @@
       title: "Wedding Reception — Abhinav & Nimya",
       description: `Wedding reception of Abhinav & Nimya (5:00 PM onwards).\nVenue: ${VENUE}\nMaps: ${MAPS}\nInvite: ${SITE_URL}`,
       location: VENUE,
-      start: "20261226T190000",
+      start: "20261226T170000",
       end: "20261226T230000",
     },
   };
