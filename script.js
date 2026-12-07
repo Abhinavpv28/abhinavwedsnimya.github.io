@@ -6,7 +6,7 @@
   const VENUE = "Pandarathu Valappil, Vilayancode, Kadannappalli Road, Near East Anganwadi / Pentac Solution, Kannur District, Kerala";
   const CEREMONY_VENUE = "Sree Kudakkath Kottanachery Temple Auditorium";
   const MAPS = "https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac";
-  const RSVP_WHATSAPP_NUMBER = "+91 8547588094"; // Digits only, including country code.
+  const RSVP_WHATSAPP_NUMBER = ""; // Digits only, including country code.
 
   const INTERACTIVE_SELECTOR =
     "a, button, .interactive, .selectable, input, textarea, select, label, summary";
@@ -185,7 +185,7 @@
     );
 
     function animateCursor() {
-      ringX += (mouseX - ringX) * 0.18;
+[O      ringX += (mouseX - ringX) * 0.18;
       ringY += (mouseY - ringY) * 0.18;
       dotX += (mouseX - dotX) * 0.45;
       dotY += (mouseY - dotY) * 0.45;
@@ -394,7 +394,7 @@
       sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       paintFoil(rect.width, rect.height);
     }
-
+[I
     function paintFoil(w, h) {
       const grad = sctx.createLinearGradient(0, 0, w, h);
       grad.addColorStop(0, "#e8d4b0");
@@ -580,7 +580,8 @@
   const awayTitles = [
     "Psst… you're invited!",
     "Save the date · Dec 26",
-    "A & N are waiting ✨",
+    "G & P are waiting ✨",
+    "Don't miss the muhurtham!",
     "Come back — you're invited!",
   ];
   let awayIdx = 0;
@@ -883,6 +884,7 @@
     /* Warm buffer under the veil (muted) so tap can unmute instantly */
     if (bgMusic) {
       const warm = async () => {
+        if (!veilOpen) return;
         try {
           bgMusic.muted = true;
           bgMusic.volume = 0.35;
@@ -962,3 +964,4 @@
     window.open(rsvpUrl, "_blank", "noopener,noreferrer");
   });
 })();
+
