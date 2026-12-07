@@ -2,10 +2,10 @@
   const MUHURTHAM = new Date("2026-12-26T11:30:00+05:30").getTime();
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  const SITE_URL = "https://abhinavwedsnimya.github.io/";
+  const SITE_URL = "https://abhinavpv28.github.io/abhinavwedsnimya.github.io";
   const VENUE = "Pandarathu Valappil, Vilayancode, Kadannappalli Road, Near East Anganwadi / Pentac Solution, Kannur District, Kerala";
   const MAPS = "https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac";
-  const RSVP_WHATSAPP_NUMBER = "+91 8547588094"; // Digits only, including country code.
+  const RSVP_WHATSAPP_NUMBER = ""; // Digits only, including country code.
 
   const INTERACTIVE_SELECTOR =
     "a, button, .interactive, .selectable, input, textarea, select, label, summary";
@@ -540,8 +540,7 @@
 
   /* ---------- WhatsApp share ---------- */
   const shareText =
-    `You're invited to the wedding reception of Abhinav & Nimya!\n\nReception · December 26, 2026, 7:00 PM onwards\nVenue: ${VENUE}\nMaps: ${MAPS}\n` +
-    SITE_URL;
+    `You're invited to the wedding reception of Abhinav & Nimya!\n\nReception · December 26, 2026, 5:00 PM onwards\nVenue: ${VENUE}\n\nWebsite: ${SITE_URL}`;
   const waUrl = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
 
   function openWhatsApp() {
@@ -645,7 +644,7 @@
   const events = {
     reception: {
       title: "Wedding Reception — Abhinav & Nimya",
-      description: `Wedding reception of Abhinav & Nimya (7:00 PM onwards).\nVenue: ${VENUE}\nMaps: ${MAPS}\nInvite: ${SITE_URL}`,
+      description: `Wedding reception of Abhinav & Nimya (5:00 PM onwards).\nVenue: ${VENUE}\nMaps: ${MAPS}\nInvite: ${SITE_URL}`,
       location: VENUE,
       start: "20261226T190000",
       end: "20261226T230000",
