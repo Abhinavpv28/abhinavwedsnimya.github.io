@@ -5,6 +5,7 @@
   const SITE_URL = "https://abhinavwedsnimya.github.io/";
   const VENUE = "Pandarathu Valappil, Vilayancode, Kadannappalli Road, Near East Anganwadi / Pentac Solution, Kannur District, Kerala";
   const MAPS = "https://maps.app.goo.gl/qhLPnp438oyhG4hLA?g_st=ac";
+  const RSVP_WHATSAPP_NUMBER = ""; // Digits only, including country code.
 
   const INTERACTIVE_SELECTOR =
     "a, button, .interactive, .selectable, input, textarea, select, label, summary";
@@ -926,14 +927,17 @@
       `Location: ${VENUE}`,
       `Maps: ${MAPS}`,
     ].join("\n");
-    const rsvpUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+    const rsvpRecipient = RSVP_WHATSAPP_NUMBER.replace(/\D/g, "");
+    const rsvpUrl = `https://wa.me/${rsvpRecipient}?text=${encodeURIComponent(message)}`;
 
     if (rsvpFallback) {
       rsvpFallback.href = rsvpUrl;
       rsvpFallback.hidden = false;
     }
     if (rsvpStatus) {
-      rsvpStatus.textContent = "Your RSVP is ready in WhatsApp. Choose the hosts to send it.";
+      rsvpStatus.textContent = rsvpRecipient
+        ? "Your RSVP is ready in WhatsApp. Tap Send to submit it to the hosts."
+        : "Your RSVP is ready in WhatsApp. Choose the hosts to send it.";
       rsvpStatus.hidden = false;
     }
     window.open(rsvpUrl, "_blank", "noopener,noreferrer");
