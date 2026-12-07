@@ -185,7 +185,7 @@
     );
 
     function animateCursor() {
-[O      ringX += (mouseX - ringX) * 0.18;
+      ringX += (mouseX - ringX) * 0.18;
       ringY += (mouseY - ringY) * 0.18;
       dotX += (mouseX - dotX) * 0.45;
       dotY += (mouseY - dotY) * 0.45;
@@ -394,7 +394,7 @@
       sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       paintFoil(rect.width, rect.height);
     }
-[I
+
     function paintFoil(w, h) {
       const grad = sctx.createLinearGradient(0, 0, w, h);
       grad.addColorStop(0, "#e8d4b0");
@@ -580,6 +580,7 @@
   const awayTitles = [
     "Psst… you're invited!",
     "Save the date · Dec 26",
+    "A & N are waiting ✨",
     "Come back — you're invited!",
   ];
   let awayIdx = 0;
@@ -882,7 +883,6 @@
     /* Warm buffer under the veil (muted) so tap can unmute instantly */
     if (bgMusic) {
       const warm = async () => {
-        if (!veilOpen) return;
         try {
           bgMusic.muted = true;
           bgMusic.volume = 0.35;
@@ -962,4 +962,3 @@
     window.open(rsvpUrl, "_blank", "noopener,noreferrer");
   });
 })();
-
