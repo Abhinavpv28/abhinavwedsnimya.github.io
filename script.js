@@ -580,8 +580,6 @@
   const awayTitles = [
     "Psst… you're invited!",
     "Save the date · Dec 26",
-    "G & P are waiting ✨",
-    "Don't miss the muhurtham!",
     "Come back — you're invited!",
   ];
   let awayIdx = 0;
