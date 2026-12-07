@@ -6,19 +6,20 @@
   <meta name="theme-color" content="#1b2410" />
   <meta name="description" content="You're invited to the wedding reception of Abhinav & Nimya — December 26, 2026, Vilayancode, Kannur." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://abhinavwedsnimya.github.io/" />
+  <link rel="canonical" href="https://abhinavpv28.github.io/abhinavwedsnimya.github.io/" />
+  <meta property="og:url" content="https://abhinavpv28.github.io/abhinavwedsnimya.github.io/" />
   <meta property="og:title" content="Abhinav & Nimya · Wedding Invitation" />
   <meta property="og:description" content="Join Abhinav & Nimya for their wedding reception · December 26, 2026 · Vilayancode, Kannur" />
-  <meta property="og:image" content="https://abhinavwedsnimya.github.io/assets/images/couple-2.jpg" />
-  <meta property="og:image:secure_url" content="https://abhinavwedsnimya.github.io/assets/images/couple-2.jpg" />
+  <meta property="og:image" content="https://abhinavpv28.github.io/abhinavwedsnimya.github.io/assets/images/couple-2.jpg" />
+  <meta property="og:image:secure_url" content="https://abhinavpv28.github.io/abhinavwedsnimya.github.io/assets/images/couple-2.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image:height" content="1600" />
   <meta property="og:image:alt" content="Abhinav and Nimya wedding invitation" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Abhinav & Nimya · Wedding Invitation" />
   <meta name="twitter:description" content="Join Abhinav & Nimya for their wedding reception · December 26, 2026 · Vilayancode, Kannur" />
-  <meta name="twitter:image" content="https://abhinavwedsnimya.github.io/assets/images/couple-2.jpg" />
+  <meta name="twitter:image" content="https://abhinavpv28.github.io/abhinavwedsnimya.github.io/assets/images/couple-2.jpg" />
   <title>Abhinav & Nimya · Wedding</title>
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/icons/favicon.png" type="image/png" sizes="32x32" />
@@ -26,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Josefin+Sans:wght@300;400;500;600&family=Noto+Sans+Malayalam:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261206-rsvp-form-3" />
+  <link rel="stylesheet" href="styles.css?v=20261207-mobile-invite" />
 </head>
 <body>
   <!-- Soft veil threshold — remove this block (+ CSS .entry-veil + JS openEntryVeil) to revert -->
@@ -199,7 +200,7 @@
           </div>
           <div class="timeline__body">
             <h3>Reception</h3>
-            <p class="timeline__time">7:00 PM onwards</p>
+            <p class="timeline__time">5:00 PM onwards</p>
             <p>An evening of warmth, laughter, and celebration with family &amp; friends.</p>
             <p class="malayalam soft">സ്വാഗതം</p>
             <div class="cal-actions">
@@ -239,7 +240,10 @@
               <span class="btn__wa" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.82c2.17 0 4.2.85 5.73 2.38a8.07 8.07 0 0 1 2.37 5.73c0 4.46-3.63 8.09-8.1 8.09-1.42 0-2.8-.37-4.02-1.07l-.29-.17-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.32c0-4.46 3.64-8.1 8.1-8.1zm4.52 10.32c-.2-.1-1.18-.58-1.36-.65-.18-.07-.31-.1-.44.1-.13.2-.5.65-.62.78-.11.13-.23.15-.43.05-.2-.1-.84-.31-1.6-.99-.59-.53-.99-1.18-1.1-1.38-.12-.2-.01-.31.09-.41.09-.09.2-.23.3-.35.1-.12.13-.2.2-.33.07-.13.03-.25-.02-.35-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.33h-.38c-.13 0-.34.05-.52.25-.18.2-.68.66-.68 1.62 0 .95.7 1.87.8 2 .1.13 1.37 2.09 3.32 2.93 1.95.84 1.95.56 2.3.53.35-.03 1.18-.48 1.34-.95.17-.46.17-.86.12-.95-.05-.08-.18-.13-.38-.23z"/></svg>
               </span>
-              WhatsApp
+              Reception invite
+            </a>
+            <a class="btn btn--wa interactive" id="shareCeremonyBtn" href="#" target="_blank" rel="noopener noreferrer" data-tap>
+              Ceremony + reception invite
             </a>
           </div>
         </div>
@@ -323,7 +327,7 @@
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
-  <script src="script.js?v=20261206-reception-address"></script>
+  <script src="script.js?v=20261207-dual-invites"></script>
   
 <script>
 (function () {
@@ -398,3 +402,4 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 </body>
 </html>
+
